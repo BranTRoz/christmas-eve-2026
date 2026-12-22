@@ -38,6 +38,7 @@ h1,h2,h3{font-family:"Familjen Grotesk",Figtree,sans-serif;margin:0;line-height:
 .pot{background:light-dark(#f1ead0,#3a3318);color:light-dark(#5e4a0e,#efe0a4)}
 .brus{background:light-dark(#d6ead7,#173822);color:light-dark(#1f5a2c,#a8e0b3)}
 .vegan{background:light-dark(#dff0e2,#16331d);color:light-dark(#17552a,#b4e8bf);border:1px solid light-dark(#9fd0ab,#2d6a3c)}
+.gravy{background:light-dark(#ecdfd2,#3e2c1d);color:light-dark(#5a3a1e,#f0d3b6)}
 .setup{background:light-dark(#e3e6ec,#272b33);color:light-dark(#333b48,#d3d9e4)}
 .vg{margin-left:auto;font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;background:light-dark(#dff0e2,#16331d);color:light-dark(#17552a,#b4e8bf)}
 .meth{margin:0;padding-left:22px}.meth li{padding:7px 0;font-size:17px}
@@ -133,7 +134,7 @@ const DISH={
   ing:['1½ cups jasmine rice','2¼ cups low-sodium vegetable broth (check the label is vegan)','1 Tbsp olive oil','1 bay leaf','½ tsp kosher salt (less if the broth is salted)'],
   method:['Rinse the rice in a bowl of cold water, swishing and draining, until the water is mostly clear (about 3 times).','Bring broth, oil, bay and salt to a boil in a heavy saucepan. Stir in the rice, return to a boil, cover and turn to the lowest heat for 15 min.','Off the heat, still covered, rest at least 10 min. Remove the bay leaf and fluff with a fork. No butter.']},
  pot:{label:'Potatoes',cls:'pot',dot:'#b8962a',short:'Mashed potatoes',name:'Mashed potatoes',yield:'Serves 6 (contains dairy)',
-  plan:'Peeled and held in cold water Wednesday. Thursday: boil at 4:45, mash at 5:05, hold covered in Oven 1 at 200°F.',
+  plan:'Peeled and held in cold water Wednesday. Thursday: boil at 4:45, mash at 5:05, hold covered in Oven 1 at 200°F. Serve with the shallot gravy.',
   keys:['Cold-water start','15–20 min simmer','Hold 200°F'],
   ing:['3½ lb Yukon Gold potatoes, peeled, 2-in chunks','1½ Tbsp kosher salt (for the water)','1 stick (8 Tbsp) unsalted butter','¾ cup sour cream, room temperature','½–¾ cup whole milk, warmed','Salt and pepper']},
  brus:{label:'Brussels',cls:'brus',dot:'#3f8a4f',short:'Brussels sprouts',name:'Balsamic-maple Brussels sprouts',yield:'2½ lb · serves 7',vegan:true,
@@ -141,6 +142,11 @@ const DISH={
   keys:['425°F','Two sheet pans','22–28 min','Glaze while hot'],
   ing:['2½ lb Brussels sprouts, trimmed and halved','3 Tbsp olive oil','1 tsp kosher salt','½ tsp black pepper',{sub:'Glaze'},'2 Tbsp balsamic vinegar','1½ Tbsp pure maple syrup','Pinch of salt',{sub:'Optional'},'⅓ cup pecans, toasted and chopped'],
   method:['Toss sprouts with oil, salt and pepper; spread on two sheet pans, cut side down, not crowded.','Roast at 425°F until deeply browned underneath and tender, 22–28 min. Swap and rotate the pans at about 12 min.','Toss hot with the glaze and pecans. Taste for salt.']},
+ gravy:{label:'Gravy',cls:'gravy',dot:'#8a5a32',short:'Shallot gravy',name:'Shallot gravy',yield:'About 2½ cups · for the mashed potatoes (vegetarian)',
+  plan:'Fully made Wednesday with vegetable broth and butter, so the vegetarian guest can have it too. Thursday: reheat on low from 5:00, thin with a splash of broth.',
+  keys:['Made Wed','Shallots 8–10 min','Simmer 8–10 min','Reheat low'],
+  ing:['4 Tbsp unsalted butter','3 shallots, thinly sliced (about ¾ cup)','1 garlic clove, minced','3 Tbsp all-purpose flour','¼ cup dry red wine (optional)','2½ cups low-sodium vegetable broth, plus more to thin','1 Tbsp soy sauce','1 thyme sprig','Salt and black pepper'],
+  method:['Melt butter over medium-low. Add shallots and a pinch of salt; cook, stirring, until soft and golden, 8–10 min. Add garlic for 30 seconds.','Sprinkle in flour and stir 2 min. Add wine (if using) and let it bubble down by half.','Whisk in broth a little at a time until smooth. Add soy sauce and thyme; simmer until it coats a spoon, 8–10 min.','Remove thyme, season with pepper and salt to taste. Leave the shallots in. Cool and refrigerate.','Thursday: reheat covered on low, whisking, and thin with broth. No Worcestershire, which has anchovies.']},
  setup:{label:'Setup',cls:'setup',dot:'#6b7280'}
 };
 const DAYS=[
@@ -153,13 +159,14 @@ const DAYS=[
    ['u4','2:15',['rat'],'Cook diced onion in 2 Tbsp olive oil on low until soft with no color, about 8 min. Add garlic for 1 min.'],
    ['u5','2:30',['rat'],'Peel and finely dice the peppers. Add to the onion with crushed tomatoes, thyme and bay; simmer until thick, 12–15 min.'],
    ['u6','2:50',['rat'],'Discard thyme stems and bay; salt. Fork-mash a third of the beans, fold in all the beans. Cool, then refrigerate.']]]]},
- {id:'wednesday',nav:'Wednesday',title:'Wednesday · Prep day',sub:'About 2 hours of active work, spread out',sections:[
+ {id:'wednesday',nav:'Wednesday',title:'Wednesday · Prep day',sub:'About 2½ hours of active work, spread out',sections:[
   ['Morning','before noon',[
    ['w1','10:00',['beef'],'Trim tenderloin (silverskin and chain off). Cut a 2½–3 lb center roast; tie every 1½ in. Salt 1 tsp/lb, pepper, thyme; seal and refrigerate.'],
    ['w2','10:30',['brus'],'Trim and halve Brussels sprouts; refrigerate in a bag with a paper towel.'],
    ['w3','11:00',['brus'],'Whisk glaze: 2 Tbsp balsamic, 1½ Tbsp maple syrup, pinch of salt. Toast and chop pecans (optional).'],
    ['w4','11:15',['rat'],'Shake vinaigrette base (3 Tbsp olive oil, 1 tsp balsamic, salt, pepper) in a jar. Parsley goes in Thursday.'],
-   ['w5','11:20',['rat'],'Trace the Dutch oven lid on parchment and cut a round to press on the vegetables.']]],
+   ['w5','11:20',['rat'],'Trace the Dutch oven lid on parchment and cut a round to press on the vegetables.'],
+   ['w8','11:30',['gravy'],'Shallots in butter until golden, 8–10 min; garlic, then flour 2 min. Wine, then broth, soy sauce, thyme; simmer 8–10 min. Cool, refrigerate.']]],
   ['Afternoon','12–5 PM',[
    ['w6','4:00',['pot'],'Peel and cut potatoes into 2-in chunks; cover with cold water and refrigerate.'],
    ['w7','4:30',['setup'],'Pull out serving dishes and platter. Label the vegan dishes (ratatouille, rice, Brussels) and give each its own spoon.']]]]},
@@ -181,6 +188,7 @@ const DAYS=[
   ['Dinner','5 PM+',[
    ['t13','5:00',['rat','setup'],'Ratatouille out when very tender; lid on to hold. Oven 1 down to 200°F (crack the door a few minutes).'],
    ['t14','5:00',['brus'],'Sprouts into Oven 2, 22–28 min. Swap and rotate pans at about 5:12.'],
+   ['t24','5:00',['gravy'],'Reheat the gravy covered on low; whisk now and then, thin with broth.'],
    ['t15','5:05',['pot'],'Drain, steam-dry 2 min, mash. Butter, then sour cream, then warm milk. Covered dish into Oven 1.'],
    ['t16','5:15',['rice'],'Rinse rice. Boil broth, oil, bay, salt; add rice, cover, lowest heat 15 min.'],
    ['t17','5:25',['setup'],'Gas grill on high, lid closed. Plates and platter into Oven 1.'],
@@ -188,7 +196,7 @@ const DAYS=[
    ['t19','5:30',['rice'],'Off the heat; rest covered.'],
    ['t20','5:40',['beef'],'Beef out of the bag. Pat very dry; rub with a little oil.'],
    ['t21','5:45',['beef'],'Sear 4–6 min total, turning every minute.'],
-   ['t22','5:52',['beef','rat','rice'],'Slice beef ½–¾ in thick. Parsley into the vinaigrette; drizzle the ratatouille. Fluff rice, remove bay.'],
+   ['t22','5:52',['beef','rat','rice','gravy'],'Slice beef ½–¾ in thick. Parsley into the vinaigrette; drizzle the ratatouille. Fluff rice, remove bay. Gravy into a warm boat.'],
    ['t23','6:00',[],'Dinner is served']]]]}
 ];
 const ALL=[];DAYS.forEach(d=>d.sections.forEach(s=>s[2].forEach(t=>ALL.push({id:t[0],t:t[1],tags:t[2],txt:t[3],day:d.id}))));
